@@ -1,0 +1,209 @@
+"use client";
+
+import { motion } from "framer-motion";
+
+export default function Page() {
+  return (
+    <main className="bg-[#0A0A0F] text-white overflow-hidden">
+
+      {/* GLOW BACKGROUND */}
+      <div className="absolute top-[-200px] left-[-200px] w-[500px] h-[500px] bg-purple-600/20 blur-[150px]" />
+
+      {/* HERO */}
+      <section className="min-h-screen flex items-center justify-between px-10 pt-28">
+
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6 }}
+          className="max-w-xl space-y-6"
+        >
+
+          <p className="text-purple-400 text-sm">
+            AI Client Acquisition System
+          </p>
+
+          <h1 className="text-6xl font-bold leading-tight">
+            Stop chasing clients.<br />
+            <span className="text-purple-400">Let the system do it.</span>
+          </h1>
+
+          <p className="text-gray-400 text-lg">
+            We build a fully automated system that finds, qualifies and converts clients for your agency.
+          </p>
+
+          <div className="flex gap-4">
+            <button className="bg-purple-600 px-6 py-3 rounded-xl shadow-lg hover:scale-105 transition">
+              Start My System
+            </button>
+
+            <button className="border border-white/20 px-6 py-3 rounded-xl hover:scale-105 transition">
+              Watch Demo
+            </button>
+          </div>
+
+          <p className="text-sm text-gray-500">
+            One-time setup • No subscription • Fully automated system
+          </p>
+
+        </motion.div>
+
+        <div className="w-[420px] h-[320px] bg-white/5 border border-white/10 rounded-2xl flex items-center justify-center backdrop-blur">
+          System Preview
+        </div>
+
+      </section>
+
+      {/* PROBLEM */}
+      <section className="py-32 text-center">
+
+        <h2 className="text-4xl font-bold">
+          Most agencies don’t fail because of skill
+        </h2>
+
+        <p className="text-gray-400 mt-4">
+          They fail because they don’t have a system.
+        </p>
+
+        <div className="grid md:grid-cols-4 gap-6 mt-12 max-w-6xl mx-auto">
+
+          {[
+            "Inconsistent leads",
+            "No follow-ups",
+            "Manual outreach",
+            "No pipeline system"
+          ].map((item, i) => (
+            <div
+              key={i}
+              className="bg-white/5 p-6 rounded-2xl border border-white/10 hover:scale-105 transition"
+            >
+              {item}
+            </div>
+          ))}
+
+        </div>
+
+      </section>
+
+      {/* SOLUTION */}
+      <section className="py-32 flex justify-between max-w-6xl mx-auto px-10">
+
+        <div className="max-w-md space-y-4">
+          <h2 className="text-4xl font-bold">
+            We build your acquisition engine
+          </h2>
+
+          <p className="text-gray-400">
+            A complete automated system that runs your client acquisition 24/7.
+          </p>
+        </div>
+
+        <div className="space-y-3">
+          {["Leads", "AI Filter", "Outreach", "Follow-up", "Close Deals"].map((s, i) => (
+            <div
+              key={i}
+              className="bg-white/5 px-6 py-3 rounded-xl border border-white/10 hover:scale-105 transition"
+            >
+              {s}
+            </div>
+          ))}
+        </div>
+
+      </section>
+
+      {/* DEMO */}
+      <section className="py-32 text-center">
+
+        <h2 className="text-4xl font-bold">How it works</h2>
+
+        <div className="flex justify-center gap-4 mt-10 flex-wrap">
+
+          {["Leads", "AI Filter", "Outreach", "Follow-up", "Pipeline"].map((s, i) => (
+            <div
+              key={i}
+              className="bg-white/5 px-6 py-4 rounded-xl border border-white/10 hover:scale-105 transition"
+            >
+              {s}
+            </div>
+          ))}
+
+        </div>
+
+      </section>
+
+      {/* BENEFITS */}
+      <section className="py-32 max-w-6xl mx-auto">
+
+        <h2 className="text-center text-4xl font-bold">Benefits</h2>
+
+        <div className="grid md:grid-cols-3 gap-6 mt-12">
+
+          {[
+            "Predictable revenue",
+            "Less manual work",
+            "Scalable system",
+            "No missed clients",
+            "Higher closing rate",
+            "Stable growth"
+          ].map((b, i) => (
+            <div
+              key={i}
+              className="bg-white/5 p-6 rounded-2xl border border-white/10 hover:scale-105 transition"
+            >
+              {b}
+            </div>
+          ))}
+
+        </div>
+
+      </section>
+
+      {/* OFFER */}
+      <section className="py-32 text-center">
+
+        <h2 className="text-4xl font-bold">Agency Growth Engine™</h2>
+
+        <div className="mt-10 max-w-lg mx-auto bg-white/5 p-8 rounded-2xl border border-purple-500/40">
+
+          <ul className="text-left space-y-2 text-gray-300">
+            <li>✔ Full system setup</li>
+            <li>✔ Lead generation engine</li>
+            <li>✔ AI outreach system</li>
+            <li>✔ Follow-up automation</li>
+          </ul>
+
+          <p className="text-3xl mt-6">$500+</p>
+
+          <button className="mt-6 w-full bg-purple-600 py-3 rounded-xl hover:scale-105 transition">
+            Pay with Binance Pay
+          </button>
+
+        </div>
+
+      </section>
+
+      {/* CTA */}
+      <section className="py-32 text-center bg-gradient-to-r from-purple-900 to-black">
+
+        <h2 className="text-5xl font-bold">
+          Stop guessing. Start scaling.
+        </h2>
+
+        <p className="text-gray-400 mt-4">
+          Build a real system that brings you clients automatically.
+        </p>
+
+        <button className="mt-8 bg-white text-black px-8 py-3 rounded-xl hover:scale-105 transition">
+          Start Now
+        </button>
+
+      </section>
+
+      {/* FOOTER */}
+      <footer className="py-10 text-center text-gray-500 border-t border-white/10">
+        Agency Growth Engine™ — All rights reserved
+      </footer>
+
+    </main>
+  );
+}
